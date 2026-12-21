@@ -5,55 +5,142 @@
 }
 
 body {
-  background-color: #090328;
+  background: radial-gradient(circle at top, #190b52 0%, #090328 65%);
   min-height: 100vh;
+  padding: 1.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  gap: 0.75rem;
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  overflow-x: hidden;
 }
 
 h2,
 p {
   color: #fff;
-  padding: 1rem;
+  padding: 0.75rem 1rem;
+  max-width: 780px;
+  line-height: 1.45;
 }
+
+h2 {
+  font-size: clamp(1.35rem, 3vw, 2.25rem);
+  letter-spacing: 0.01em;
+}
+
+body > p {
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  color: #e6e1ff;
+}
+
 button {
-  padding: 10px 5px;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.35rem;
   border: 1px solid gold;
   border-radius: 10px;
-  background-color: blueviolet;
+  background: linear-gradient(135deg, #8a2be2, #5b21b6);
   color: #fff;
-  box-shadow: 0 0 10px white;
-  transition: 0.3s;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  font-size: 20px;
+  font-size: clamp(0.95rem, 1.8vw, 1.25rem);
+  max-width: 100%;
 }
+
 button:hover {
   cursor: pointer;
-  box-shadow: 0 0 15px white;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.6);
 }
+
+button:active {
+  transform: translateY(0);
+}
+
 .ana_element {
   position: relative;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  border: 2px solid rgba(138, 43, 226, 0.25);
+  overflow-y: auto;
+  text-align: center;
 }
+
 .yok_et_butonu {
   color: #000;
+  background-color: #f3f0ff;
   position: absolute;
-  top: 10px;
-  right: 10px;
+  top: 12px;
+  right: 12px;
   width: 40px;
   height: 40px;
   display: flex;
   padding: 3px;
-  font-size: 25px;
+  font-size: 22px;
+  font-weight: bold;
   align-items: center;
   justify-content: center;
-transition: 0.2s;
-box-shadow: 0 0 3px #090328;
-border-radius: 50%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 0 6px rgba(9, 3, 40, 0.35);
+  border-radius: 50%;
 }
-.yok_et_butonu:hover {
-box-shadow: 0 0 5px #090328;
-cursor: pointer;
 
+.yok_et_butonu:hover {
+  background-color: #e2d9ff;
+  box-shadow: 0 0 10px rgba(9, 3, 40, 0.55);
+  transform: scale(1.06);
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 1.25rem;
+  }
+
+  .ana_element {
+    width: 90% !important;
+    left: 5% !important;
+    height: auto !important;
+    min-height: 75vh;
+    padding: 3rem 1.25rem 2rem;
+    font-size: 1.5rem !important;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+    justify-content: center;
+  }
+
+  h2,
+  p {
+    padding: 0.5rem 0.25rem;
+  }
+
+  button {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .ana_element {
+    width: 94% !important;
+    left: 3% !important;
+    top: 3% !important;
+    height: auto !important;
+    min-height: 70vh;
+    padding: 3.25rem 1rem 1.75rem;
+    font-size: 1.15rem !important;
+    border-radius: 14px;
+  }
+
+  .yok_et_butonu {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+    top: 10px;
+    right: 10px;
+  }
 }
