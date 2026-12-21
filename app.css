@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #090328;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+h2,
+p {
+  color: #fff;
+  padding: 1rem;
+}
+button {
+  padding: 10px 5px;
+  border: 1px solid gold;
+  border-radius: 10px;
+  background-color: blueviolet;
+  color: #fff;
+  box-shadow: 0 0 10px white;
+  transition: 0.3s;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+}
+button:hover {
+  cursor: pointer;
+  box-shadow: 0 0 15px white;
+}
+.ana_element {
+  position: relative;
+}
+.yok_et_butonu {
+  color: #000;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  padding: 3px;
+  font-size: 25px;
+  align-items: center;
+  justify-content: center;
+transition: 0.2s;
+box-shadow: 0 0 3px #090328;
+border-radius: 50%;
+}
+.yok_et_butonu:hover {
+box-shadow: 0 0 5px #090328;
+cursor: pointer;
+
+}
